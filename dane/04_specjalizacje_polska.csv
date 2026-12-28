@@ -1,0 +1,95 @@
+﻿dziedzina,rodzaj,specjalisci_wszyscy,specjalisci_wykonujacy,I_stopien_wszyscy,I_stopien_wykonujacy
+Alergologia,lekarska,1596,1563,0,0
+Anestezjologia i intensywna terapia,lekarska,7010,6630,1266,1088
+Angiologia,lekarska,313,307,0,0
+Audiologia i foniatria,lekarska,407,399,0,0
+Balneologia i medycyna fizykalna,lekarska,705,648,15,6
+Chirurgia dziecięca,lekarska,965,901,285,252
+Chirurgia klatki piersiowej,lekarska,311,297,0,0
+Chirurgia naczyniowa,lekarska,720,702,0,0
+Chirurgia ogólna,lekarska,6925,6604,2490,2274
+Chirurgia onkologiczna,lekarska,1137,1117,0,0
+Chirurgia plastyczna,lekarska,326,315,0,0
+Choroby płuc,lekarska,2945,2723,208,163
+Choroby płuc dzieci,lekarska,182,164,0,0
+Choroby wewnętrzne,lekarska,20982,20258,10125,9009
+Choroby zakaźne,lekarska,1129,1028,122,99
+Dermatologia i wenerologia,lekarska,2298,2199,674,528
+Diabetologia,lekarska,1771,1745,1,1
+Diagnostyka laboratoryjna,lekarska,177,108,149,90
+Endokrynologia,lekarska,1888,1861,0,0
+Endokrynologia ginekologiczna i rozrodczość,lekarska,118,116,0,0
+Endokrynologia i diabetologia dziecięca,lekarska,218,218,0,0
+Farmakologia kliniczna,lekarska,112,97,1,0
+Fizjologia kliniczna,lekarska,1,1,1,1
+Gastroenterologia,lekarska,1305,1281,0,0
+Gastroenterologia dziecięca,lekarska,152,152,0,0
+Genetyka kliniczna,lekarska,170,165,0,0
+Geriatria,lekarska,618,603,0,0
+Ginekologia onkologiczna,lekarska,409,407,0,0
+Hematologia,lekarska,663,647,0,0
+Higiena i epidemiologia wojskowa,wojskowa,1,1,0,0
+Hipertensjologia,lekarska,392,384,0,0
+Immunologia kliniczna,lekarska,175,174,0,0
+Intensywna terapia,lekarska,42,42,0,0
+Kardiochirurgia,lekarska,413,403,0,0
+Kardiologia,lekarska,5784,5700,0,0
+Kardiologia dziecięca,lekarska,226,224,0,0
+Medycyna lotnicza,lekarska,64,61,191,181
+Medycyna lotnicza wojskowa,wojskowa,13,10,44,37
+Medycyna morska wojskowa,wojskowa,9,8,4,3
+Medycyna nuklearna,lekarska,356,344,11,10
+Medycyna paliatywna,lekarska,688,682,0,0
+Medycyna pracy,lekarska,1933,1747,1384,1106
+Medycyna ratunkowa,lekarska,1230,1220,0,0
+Medycyna rodzinna,lekarska,12679,12327,268,229
+Medycyna sądowa,lekarska,163,156,49,44
+Medycyna sportowa (cywilna),lekarska,349,339,0,0
+Medycyna sportowa wojskowa,wojskowa,3,0,3,2
+Medycyna tropikalna,lekarska,60,59,0,0
+Medycyna morska i tropikalna,lekarska,126,109,4,4
+Mikrobiologia lekarska,lekarska,99,85,40,23
+Nefrologia,lekarska,1509,1486,0,0
+Nefrologia dziecięca,lekarska,147,146,0,0
+Neonatologia,lekarska,1907,1808,1,1
+Neurochirurgia,lekarska,674,663,32,31
+Neurologia,lekarska,4138,3987,825,704
+Neurologia dziecięca,lekarska,558,536,0,0
+Neuropatologia,lekarska,33,33,0,0
+Ochrona radiologiczna wojskowa,wojskowa,0,0,1,0
+Okulistyka,lekarska,4470,4236,1016,853
+Onkologia i hematologia dziecięca,lekarska,274,271,0,0
+Onkologia kliniczna,lekarska,1298,1283,0,0
+Ortopedia i traumatologia narządu ruchu,lekarska,4515,4413,454,409
+Otorynolaryngologia,lekarska,2529,2394,1169,1027
+Otorynolaryngologia dziecięca,lekarska,248,237,0,0
+Patomorfologia,lekarska,717,681,180,158
+Pediatria,lekarska,9575,8857,7714,6752
+Pediatria metaboliczna,lekarska,39,39,0,0
+Perinatologia,lekarska,159,159,0,0
+Położnictwo i ginekologia,lekarska,7392,7048,1273,1076
+Psychiatria,lekarska,4678,4545,532,444
+Psychiatria dzieci i młodzieży,lekarska,621,602,39,35
+Radiologia i diagnostyka obrazowa,lekarska,4525,4366,550,461
+Radioterapia onkologiczna,lekarska,775,742,153,146
+Rehabilitacja medyczna,lekarska,2043,1946,186,143
+Reumatologia,lekarska,2022,1882,0,0
+Seksuologia,lekarska,239,234,0,0
+Toksykologia kliniczna,lekarska,110,108,2,2
+Toksykologia wojskowa,wojskowa,0,0,0,0
+Transfuzjologia kliniczna,lekarska,220,195,31,28
+Transplantologia kliniczna,lekarska,621,613,0,0
+Urologia,lekarska,1626,1577,0,0
+Urologia dziecięca,lekarska,86,86,0,0
+Zdrowie publiczne wojskowe,wojskowa,0,0,0,0
+Chirurgia stomatologiczna,dentystyczna,1305,1201,964,852
+Ortodoncja,dentystyczna,1596,1486,0,0
+Periodontologia,dentystyczna,667,640,0,0
+Protetyka stomatologiczna,dentystyczna,1918,1711,0,0
+Stomatologia dziecięca,dentystyczna,883,724,315,148
+Stomatologia zachowawcza z endodoncją,dentystyczna,2267,1782,10580,9026
+Chirurgia szczękowo-twarzowa,wspólna,518,489,0,0
+Epidemiologia,wspólna,236,201,9,2
+Higiena,wspólna,59,43,175,129
+Pedagogika medyczna,wspólna,1,0,0,0
+Zdrowie publiczne,wspólna,1200,1006,651,509
